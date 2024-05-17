@@ -1,6 +1,6 @@
 [Home](https://github.com/Strategic-Futures-Lab/Topic_Mapping_Pipeline/wiki)
 
 Documentation:
- - [Version 2.0](https://github.com/Strategic-Futures-Lab/Topic_Mapping_Pipeline/wiki/doc_v2/index)
-    - [Getting Started](doc_v2/getting_started)
-    - [System Overview](doc_v2/system_overview)
+ - [Version 2](DocumentationIndex_doc_v2)
+    - [Getting Started](GettingStarted_doc_v2)
+    - [System Overview](SystemOverview_doc_v2)
