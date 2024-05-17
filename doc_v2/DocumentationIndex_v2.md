@@ -1,22 +1,22 @@
-# Topic Mapping Pipeline [![CC BY-NC 4.0][cc-by-nc-shield]][cc-by-nc]
+# Topic Mapping Pipeline
 
 ## Documentation Index
-- [Getting Started](GettingStarted.md)
-- [System Overview](SystemOverview.md)
-- [Meta-Parameters](MetaParameters.md)
+- [Getting Started](GettingStarted_v2)
+- [System Overview](SystemOverview_v2)
+- [Meta-Parameters](MetaParameters_v2)
 - Modules
-    - [Input](InputModule.md)
-    - [Lemmatise](LemmatiseModule.md)
-    - [Topic Model](ModelModule.md)
-        - [Infer Documents](InferenceModule.md)
-        - [Export Topic Model](ExportModule.md)
+    - [Input](InputModule_v2)
+    - [Lemmatise](LemmatiseModule_v2)
+    - [Topic Model](ModelModule_v2)
+        - [Infer Documents](InferenceModule_v2)
+        - [Export Topic Model](ExportModule_v2)
     - Analysis
-        - [Label Indexing](LabelIndexModule.md)
-        - [Topic Distribution](TopicDistributionModule.md)
-            - [Compare Distribution](CompareDistributionModule.md)
-        - [Topic Clustering](TopicClusteringModule.md)
-    - [Topic Mapping](TopicMappingModule.md)
-        - [Overwrite Map](OverwriteMapModule.md)
+        - [Label Indexing](LabelIndexModule_v2)
+        - [Topic Distribution](TopicDistributionModule_v2)
+            - [Compare Distribution](CompareDistributionModule_v2)
+        - [Topic Clustering](TopicClusteringModule_v2)
+    - [Topic Mapping](TopicMappingModule_v2)
+        - [Overwrite Map](OverwriteMapModule_v2)
 
 ## References
 
@@ -180,13 +180,3 @@ Cite:
 }
 ```
 -->
-
----
-This work is licensed under a [Creative Commons Attribution 4.0 International
-License][cc-by-nc].
-
-[![CC BY-NC 4.0][cc-by-nc-image]][cc-by-nc]
-
-[cc-by-nc]: http://creativecommons.org/licenses/by-nc/4.0/
-[cc-by-nc-image]: https://i.creativecommons.org/l/by-nc/4.0/88x31.png
-[cc-by-nc-shield]: https://img.shields.io/badge/License-CC%20BY--NC%204.0-lightgrey.svg

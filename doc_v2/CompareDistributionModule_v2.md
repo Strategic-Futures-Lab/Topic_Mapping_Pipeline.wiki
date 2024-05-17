@@ -1,6 +1,4 @@
-# Topic Mapping Pipeline [![CC BY-NC 4.0][cc-by-nc-shield]][cc-by-nc]
-
-[< Previous](TopicDistributionModule.md) | [Index](index.md) | [Next >](TopicClusteringModule.md)
+# Topic Mapping Pipeline 
 
 ---
 
@@ -10,7 +8,7 @@ The Compare Distribution module reads two sets of topics (same topics, one set o
 documents) and produces a comparison of their distributions. Each comparison is saved with the new topics, in their 
 ***Topic JSON files*** , and optionally on separate ***Comparison CSV file(s)*** for summary.
 
-The use of this module is optional, and only fits with the use of the [Document Inference module](InferenceModule.md):
+The use of this module is optional, and only fits with the use of the [Document Inference module](InferenceModule_v2):
 with new documents having their topic distribution inferred, topics have new weights.
 
 The Compare Distribution module is contained in the `P4_Analysis.TopicDistribution` package, in the
@@ -46,9 +44,9 @@ The Compare Distribution module entry in the project file should have the follow
 | `mainOutput` | Path to the CSV file comparing the distributions over main topics * | Yes | `""` (no export) |
 | `subOutput` | Path to the CSV file comparing the distributions over sub topics * | Yes | `""` (no export) |
 | `output` | Path to the CSV file comparing the distributions over both main and sub topics, note that if the model is non-hierarchical, this is equivalent to `mainOutput` * | Yes | `""` (no export) |
-- \* These paths are relative to the [data directory](MetaParameters.md);
-- \** These paths are relative to the [source directory](MetaParameters.md);
-- \*** This default value implies a non-hierarchical model, if the [model type meta-parameter](MetaParameters.md) is set to `hierarchical`, a path must be provided.
+- \* These paths are relative to the [data directory](MetaParameters_v2);
+- \** These paths are relative to the [source directory](MetaParameters_v2);
+- \*** This default value implies a non-hierarchical model, if the [model type meta-parameter](MetaParameters_v2) is set to `hierarchical`, a path must be provided.
 
 ## Output
 
@@ -95,16 +93,3 @@ The `topic` column identifies topics using their top labels. Then, for each dist
 - the `current` column indicates the topic weight in the new topic JSON file;
 - the `diffInitial` column indicates the difference between the `current` column and the `initial` column;
 - the `diffPrevious` column indicates the difference between the `current` column and the `previous` column.
-
----
-
-[< Previous](TopicDistributionModule.md) | [Index](index.md) | [Next >](TopicClusteringModule.md)
-
-This work is licensed under a [Creative Commons Attribution 4.0 International
-License][cc-by-nc].
-
-[![CC BY-NC 4.0][cc-by-nc-image]][cc-by-nc]
-
-[cc-by-nc]: http://creativecommons.org/licenses/by-nc/4.0/
-[cc-by-nc-image]: https://i.creativecommons.org/l/by-nc/4.0/88x31.png
-[cc-by-nc-shield]: https://img.shields.io/badge/License-CC%20BY--NC%204.0-lightgrey.svg

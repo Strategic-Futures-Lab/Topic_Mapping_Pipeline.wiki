@@ -1,15 +1,13 @@
-# Topic Mapping Pipeline [![CC BY-NC 4.0][cc-by-nc-shield]][cc-by-nc]
-
-[< Previous](TopicMappingModule.md) | [Index](index.md) <!-- | [Next >]() -->
+# Topic Mapping Pipeline 
 
 ---
 
 # Overwrite Map Module
 
 The Overwrite Map module creates a ***Map JSON file*** based on existing mappable data (from an existing Map JSON file), 
-and with new topic data, such as labels and topic size (as computed by the [Topic Distribution module](TopicDistributionModule.md)).
+and with new topic data, such as labels and topic size (as computed by the [Topic Distribution module](TopicDistributionModule_v2)).
 
-The use of this module is optional, and only fits with the use of the [Document Inference module](InferenceModule.md):
+The use of this module is optional, and only fits with the use of the [Document Inference module](InferenceModule_v2):
 with new documents having their topic distribution inferred, topics have new weights.
 
 The Overwrite Map module is contained in the `P5_TopicMapping` package, in the `OverwriteMap.java` class.
@@ -42,23 +40,12 @@ The Overwrite Map module entry in the project file should have the following str
 | `subMapsOutput` | Path to the output new sub map JSON file **** | Required if the model is hierarchical | |
 | `sizeName` | Name of the topic distribution to use to update topic size data in the map | Yes | `""` (no update) |
 | `overwriteLabels` | Flag for updating the topics' top labels in the map | Yes | `false` (no update) |
-- \* These paths are relative to the [data directory](MetaParameters.md);
-- \** This default value implies a non-hierarchical model, if the [model type meta-parameter](MetaParameters.md) is set to `hierarchical`, a path must be provided;
-- \*** These paths are relative to the [source directory](MetaParameters.md);
-- \**** These paths are relative to the [output directory](MetaParameters.md).
+- \* These paths are relative to the [data directory](MetaParameters_v2);
+- \** This default value implies a non-hierarchical model, if the [model type meta-parameter](MetaParameters_v2) is set to `hierarchical`, a path must be provided;
+- \*** These paths are relative to the [source directory](MetaParameters_v2);
+- \**** These paths are relative to the [output directory](MetaParameters_v2).
 
 ## Output
 
-The output of the Overwrite Map module is similar to the output of the [Topic Mapping module](TopicMappingModule.md).
+The output of the Overwrite Map module is similar to the output of the [Topic Mapping module](TopicMappingModule_v2).
 
----
-
-[< Previous](TopicMappingModule.md) | [Index](index.md) <!-- | [Next >]() -->
-
-This work is licensed under a [Creative Commons Attribution 4.0 International License][cc-by-nc].
-
-[![CC BY-NC 4.0][cc-by-nc-image]][cc-by-nc]
-
-[cc-by-nc]: http://creativecommons.org/licenses/by-nc/4.0/
-[cc-by-nc-image]: https://i.creativecommons.org/l/by-nc/4.0/88x31.png
-[cc-by-nc-shield]: https://img.shields.io/badge/License-CC%20BY--NC%204.0-lightgrey.svg

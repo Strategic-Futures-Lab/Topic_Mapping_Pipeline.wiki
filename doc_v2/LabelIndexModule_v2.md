@@ -1,6 +1,4 @@
-# Topic Mapping Pipeline [![CC BY-NC 4.0][cc-by-nc-shield]][cc-by-nc]
-
-[< Previous](ExportModule.md) | [Index](index.md) | [Next >](TopicDistributionModule.md)
+# Topic Mapping Pipeline 
 
 ---
 
@@ -37,9 +35,9 @@ The Label Index module entry in the project file should have the following struc
 | `useAllDocuments` | Flag for indexing labels from all documents, not just the top documents of each topic | Yes, only needed if `documents` is set | `false` (only index from top documents in topics) |
 | `useAllLabels` | Flag for indexing all labels (in documents), not just the top labels of each topic  | Yes, only needed if `documents` is set | `false` (only index top labels in topics) |
 | `output` | Path to the output index JSON file *** | No | |
-- \* These paths are relative to the [data directory](MetaParameters.md);
-- \** This default value implies a non-hierarchical model, if the [model type meta-parameter](MetaParameters.md) is set to `hierarchical`, a path must be provided;
-- \*** This path is relative to the [output directory](MetaParameters.md).
+- \* These paths are relative to the [data directory](MetaParameters_v2);
+- \** This default value implies a non-hierarchical model, if the [model type meta-parameter](MetaParameters_v2) is set to `hierarchical`, a path must be provided;
+- \*** This path is relative to the [output directory](MetaParameters_v2).
 
 ## Output
 
@@ -65,15 +63,3 @@ It lists all the labels indexed and attaches an object to them, with the followi
 label, and the second item the list of ids for their assigned main topics;
 - `documents` the list of document ids from the `documents` JSON file containing this label.
 
----
-
-[< Previous](ExportModule.md) | [Index](index.md) | [Next >](TopicDistributionModule.md)
-
-This work is licensed under a [Creative Commons Attribution 4.0 International
-License][cc-by-nc].
-
-[![CC BY-NC 4.0][cc-by-nc-image]][cc-by-nc]
-
-[cc-by-nc]: http://creativecommons.org/licenses/by-nc/4.0/
-[cc-by-nc-image]: https://i.creativecommons.org/l/by-nc/4.0/88x31.png
-[cc-by-nc-shield]: https://img.shields.io/badge/License-CC%20BY--NC%204.0-lightgrey.svg

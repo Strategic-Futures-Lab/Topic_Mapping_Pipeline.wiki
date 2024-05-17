@@ -1,6 +1,4 @@
-# Topic Mapping Pipeline [![CC BY-NC 4.0][cc-by-nc-shield]][cc-by-nc]
-
-[< Previous](InputModule.md) | [Index](index.md) | [Next >](ModelModule.md)
+# Topic Mapping Pipeline
 
 ---
 
@@ -39,8 +37,8 @@ The parameters for Lemmatise module entry in the project file should have the fo
 | `stopPhrases` | List of phrases, or groups of words, to exclude from documents' texts (before lemmatisation) *** | Yes | `[]` |
 | `minDocLemmas` or `minLemmas` | Minimum number of lemmas a document must have in its text to be kept for modelling | Yes | `1` |
 | `minLemmaCount` | Minimum number of times a lemma must be counted, across all documents **** | Yes | `0` |
-- \* These paths are relative to the [data directory](MetaParameters.md);
-- \** This gets overwritten by the [document fields meta-parameter](MetaParameters.md) (if set);
+- \* These paths are relative to the [data directory](MetaParameters_v2);
+- \** This gets overwritten by the [document fields meta-parameter](MetaParameters_v2) (if set);
 - \*** This lets you filter out terms which are too generic or over-represented in the corpus;
 - \**** This lets you filter out under-represented lemmas, note that **using this option may remove a large amount of information**.
 
@@ -95,15 +93,3 @@ Then the file has a `lemmas` list, with one object per document with the followi
 - if the document was too short (as per the setting of `minDocLemmas` in the specifications), the documents is
   flagged as such with a boolean (`tooShort`).
 
----
-
-[< Previous](InputModule.md) | [Index](index.md) | [Next >](ModelModule.md)
-
-This work is licensed under a [Creative Commons Attribution 4.0 International
-License][cc-by-nc].
-
-[![CC BY-NC 4.0][cc-by-nc-image]][cc-by-nc]
-
-[cc-by-nc]: http://creativecommons.org/licenses/by-nc/4.0/
-[cc-by-nc-image]: https://i.creativecommons.org/l/by-nc/4.0/88x31.png
-[cc-by-nc-shield]: https://img.shields.io/badge/License-CC%20BY--NC%204.0-lightgrey.svg

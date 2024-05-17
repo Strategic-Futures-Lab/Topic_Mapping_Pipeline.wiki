@@ -1,6 +1,4 @@
-# Topic Mapping Pipeline [![CC BY-NC 4.0][cc-by-nc-shield]][cc-by-nc]
-
-[< Previous](GettingStarted.md) | [Index](index.md) | [Next >](MetaParameters.md)
+# Topic Mapping Pipeline 
 
 ---
 
@@ -93,16 +91,3 @@ sometimes overwrite the module-level specifications.
 
 The other objects are only necessary if the respective module should be run (the project manager won't read them if not
 necessary). 
-
----
-
-[< Previous](GettingStarted.md) | [Index](index.md) | [Next >](MetaParameters.md)
-
-This work is licensed under a [Creative Commons Attribution 4.0 International
-License][cc-by-nc].
-
-[![CC BY-NC 4.0][cc-by-nc-image]][cc-by-nc]
-
-[cc-by-nc]: http://creativecommons.org/licenses/by-nc/4.0/
-[cc-by-nc-image]: https://i.creativecommons.org/l/by-nc/4.0/88x31.png
-[cc-by-nc-shield]: https://img.shields.io/badge/License-CC%20BY--NC%204.0-lightgrey.svg

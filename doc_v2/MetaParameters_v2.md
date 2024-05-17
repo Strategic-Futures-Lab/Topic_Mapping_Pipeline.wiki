@@ -1,6 +1,4 @@
-# Topic Mapping Pipeline [![CC BY-NC 4.0][cc-by-nc-shield]][cc-by-nc]
-
-[< Previous](SystemOverview.md) | [Index](index.md) | [Next >](InputModule.md)
+# Topic Mapping Pipeline 
 
 ---
 
@@ -31,24 +29,24 @@ The directories meta-parameters allow you to set the directory of data file for 
 | `outputDir` | The directory for all the final data files generated. |
 
 Examples of input sources:
-- input corpus files/directories for [Input Modules](InputModule.md);
-- previous serialised models for [the Inference Module](InferenceModule.md) as well as previous distribution
+- input corpus files/directories for [Input Modules](InputModule_v2);
+- previous serialised models for [the Inference Module](InferenceModule_v2) as well as previous distribution
   files or map files to compare and/or overwrite after having inferred documents.
 
 Examples of temporary data files:
-- corpus from the [Input Modules](InputModule.md);
-- lemmas from the [Lemmatise Module](LemmatiseModule.md);
-- model files from the [Model Modules](ModelModule.md);
-- topic distribution files from the [Distribution Module](TopicDistributionModule.md);
-- topic clusters files from the [Cluster Module](TopicClusteringModule.md).
+- corpus from the [Input Modules](InputModule_v2);
+- lemmas from the [Lemmatise Module](LemmatiseModule_v2);
+- model files from the [Model Modules](ModelModule_v2);
+- topic distribution files from the [Distribution Module](TopicDistributionModule_v2);
+- topic clusters files from the [Cluster Module](TopicClusteringModule_v2).
 
 
 Examples of final data files:
-- model export files from the [Export Model Module](ExportModule.md);
-- inferred documents files from the [Document Inference Module](InferenceModule.md);
-- label index from the [Label Index Module](LabelIndexModule.md);
-- separate distribution files from the [Distribution Module](TopicDistributionModule.md);
-- map data files from the [Mapping Modules](TopicMappingModule.md).
+- model export files from the [Export Model Module](ExportModule_v2);
+- inferred documents files from the [Document Inference Module](InferenceModule_v2);
+- label index from the [Label Index Module](LabelIndexModule_v2);
+- separate distribution files from the [Distribution Module](TopicDistributionModule_v2);
+- map data files from the [Mapping Modules](TopicMappingModule_v2).
 
 All of these parameters are optional, and will only come to complete the filenames used at module level with the 
 structure: 
@@ -83,15 +81,3 @@ It is optional, and will overwrite the module-level specification if set.
 Because it is often the case that those lists are identical, you can use the meta-parameter `docFields` to set
 these module specifications in one place. It is optional, and will overwrite the module-level specification if set.
 
----
-
-[< Previous](SystemOverview.md) | [Index](index.md) | [Next >](InputModule.md)
-
-This work is licensed under a [Creative Commons Attribution 4.0 International
-License][cc-by-nc].
-
-[![CC BY-NC 4.0][cc-by-nc-image]][cc-by-nc]
-
-[cc-by-nc]: http://creativecommons.org/licenses/by-nc/4.0/
-[cc-by-nc-image]: https://i.creativecommons.org/l/by-nc/4.0/88x31.png
-[cc-by-nc-shield]: https://img.shields.io/badge/License-CC%20BY--NC%204.0-lightgrey.svg

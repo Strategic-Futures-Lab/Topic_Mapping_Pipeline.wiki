@@ -1,6 +1,4 @@
-# Topic Mapping Pipeline [![CC BY-NC 4.0][cc-by-nc-shield]][cc-by-nc]
-
-[< Previous](MetaParameters.md) | [Index](index.md) | [Next >](LemmatiseModule.md)
+# Topic Mapping Pipeline
 
 ---
 
@@ -47,11 +45,11 @@ The parameters for the Input module in the project file should have the followin
 | `module` | Module to use: `"CSV"`, `"PDF"`, `"GTR"` or `"TXT"` | No | |
 | `source` | Path to the input file or directory * | No | |
 | `output` | Path to the output corpus JSON file ** | No | |
-- \* This path is relative to the [source directory](MetaParameters.md):
+- \* This path is relative to the [source directory](MetaParameters_v2):
   - the CSV and GTR modules accept a `.csv` file;
   - the PDF module accept a directory input containing `.pdf` files;
   - the TXT module accepts either a single `.txt` file or a directory containing `.txt` files.
-- \** This path is relative to the [data directory](MetaParameters.md).
+- \** This path is relative to the [data directory](MetaParameters_v2).
 
 Additional parameters are available depending on the module used.
 
@@ -146,15 +144,3 @@ With the TXT module, similar to the PDF module:
   - `filename` becomes the `.txt` file name + the split number;
   - a `originalFilename` field gets the `.txt` file name only.
 
----
-
-[< Previous](MetaParameters.md) | [Index](index.md) | [Next >](LemmatiseModule.md)
-
-This work is licensed under a [Creative Commons Attribution 4.0 International
-License][cc-by-nc].
-
-[![CC BY-NC 4.0][cc-by-nc-image]][cc-by-nc]
-
-[cc-by-nc]: http://creativecommons.org/licenses/by-nc/4.0/
-[cc-by-nc-image]: https://i.creativecommons.org/l/by-nc/4.0/88x31.png
-[cc-by-nc-shield]: https://img.shields.io/badge/License-CC%20BY--NC%204.0-lightgrey.svg

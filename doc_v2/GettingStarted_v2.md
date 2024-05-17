@@ -1,6 +1,4 @@
-# Topic Mapping Pipeline [![CC BY-NC 4.0][cc-by-nc-shield]][cc-by-nc]
-
-[Index](index.md) | [Next >](SystemOverview.md)
+# Topic Mapping Pipeline 
 
 ---
 
@@ -10,10 +8,10 @@
 
 1. You will need to have a Java Runtime Environment (JRE) installed on your machine, version 11 at least.
 
-2. Download the pipeline's JAR from the [release page](https://github.com/strategicfutureslab/Topic_Mapping_Pipeline/releases).
+2. Download the pipeline's JAR from the [release page](https://github.com/Strategic-Futures-Lab/Topic_Mapping_Pipeline/releases).
 
 3. Create a `project.json` file:
-    - follow the rest of this guide for more details, starting with the [System Overview](SystemOverview.md);
+    - follow the rest of this guide for more details, starting with the [System Overview](SystemOverview_v2);
     - check `files/project.json` for an example;
     - note that in the `project.json` paths are relative to the location of `Topic_Mapping_Pipeline.jar` on your machine.
 
@@ -49,7 +47,7 @@ The `-Xmx` option lets you adjust the maximum heap size of the application, in t
    
 5. When setting up the build process, to create an updated JAR of the pipeline:
     - you should instruct your IDE to extract dependencies to the target JAR file;
-    - make sure to publish the [new release](https://github.com/strategicfutureslab/Topic_Mapping_Pipeline/releases/new).
+    - make sure to publish the [new release](https://github.com/Strategic-Futures-Lab/Topic_Mapping_Pipeline/releases/new).
    
 6. The `.idea` folder and `Topic_Mapping_Pipeline.iml` file should allow you to set up the project with IntelliJ IDEA.
 
@@ -59,16 +57,3 @@ Note on using Git:
 
 > Although it has been deprecated, the previous version of the mapping module has been written in JavaScript (`js_scripts` folder).
   If you wish to use this version, you will need to install [NodeJS](https://nodejs.org/en/) to execute JavaScript.
-
----
-
-[Index](index.md) | [Next >](SystemOverview.md)
-
-This work is licensed under a [Creative Commons Attribution 4.0 International
-License][cc-by-nc].
-
-[![CC BY-NC 4.0][cc-by-nc-image]][cc-by-nc]
-
-[cc-by-nc]: http://creativecommons.org/licenses/by-nc/4.0/
-[cc-by-nc-image]: https://i.creativecommons.org/l/by-nc/4.0/88x31.png
-[cc-by-nc-shield]: https://img.shields.io/badge/License-CC%20BY--NC%204.0-lightgrey.svg

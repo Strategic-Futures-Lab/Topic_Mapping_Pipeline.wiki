@@ -1,6 +1,4 @@
-# Topic Mapping Pipeline [![CC BY-NC 4.0][cc-by-nc-shield]][cc-by-nc]
-
-[< Previous](CompareDistributionModule.md) | [Index](index.md) | [Next >](TopicMappingModule.md)
+# Topic Mapping Pipeline
 
 ---
 
@@ -43,8 +41,8 @@ The Topic Clustering module entry in the project file should have the following 
 | `clusters` | Number of clusters to identify in the set of (main) topics | Yes | `1` |
 | `output` or `mainOutput` (if the model is hierarchical) | Path to the output clustered (main) topics JSON file to generate * | No | |
 | `subOutput` | Path to the output clustered sub topics JSON file to generate * |  Required if the model is hierarchical | |
-- \* These paths are relative to the [data directory](MetaParameters.md);
-- \** This default value implies a non-hierarchical model, if the [model type meta-parameter](MetaParameters.md) is set to `hierarchical`, a path must be provided.
+- \* These paths are relative to the [data directory](MetaParameters_v2);
+- \** This default value implies a non-hierarchical model, if the [model type meta-parameter](MetaParameters_v2) is set to `hierarchical`, a path must be provided.
 
 When building the hierarchical clustering, the module will explore the topics' distance matrix to estimate which are 
 closest. As it does so, it merges topics together and *collapses* the distance matrix by calculating new distances  
@@ -107,15 +105,3 @@ Each sub topic group contains:
 - `similarities` the topic to topic similarity matrix for topics of that group;
 - `linkageTable` with the same structure as presented above, for topics of that group.
 
----
-
-[< Previous](CompareDistributionModule.md) | [Index](index.md) | [Next >](TopicMappingModule.md)
-
-This work is licensed under a [Creative Commons Attribution 4.0 International
-License][cc-by-nc].
-
-[![CC BY-NC 4.0][cc-by-nc-image]][cc-by-nc]
-
-[cc-by-nc]: http://creativecommons.org/licenses/by-nc/4.0/
-[cc-by-nc-image]: https://i.creativecommons.org/l/by-nc/4.0/88x31.png
-[cc-by-nc-shield]: https://img.shields.io/badge/License-CC%20BY--NC%204.0-lightgrey.svg

@@ -1,12 +1,10 @@
-# Topic Mapping Pipeline [![CC BY-NC 4.0][cc-by-nc-shield]][cc-by-nc]
-
-[< Previous](LemmatiseModule.md) | [Index](index.md) | [Next >](InferenceModule.md)
+# Topic Mapping Pipeline
 
 ---
 
 # Topic Model Modules
 
-The Topic Model modules use the lemmas data [previously created](LemmatiseModule.md) to create one or more topic 
+The Topic Model modules use the lemmas data [previously created](LemmatiseModule_v2) to create one or more topic 
 model(s) from it. The lemmas data is then saved in a ***Document JSON file*** and the generated topics are saved in 
 ***Topic JSON file(s)***.
 
@@ -46,8 +44,8 @@ The Topic Model module entry in the project file should has the following struct
 | `model` or `mainModel` (if the model is hierarchical) | Specification object for the (main) topic model | No | |
 | `subModel` | Specification object for the sub topic model | Required if `modelType` is `hierarchical` | |
 | `hierarchy` | Specification object for the hierarchical assignment between main topic model and sub topic model | Required if `modelType` is `hierarchical` | |
-- \* These paths are relative to the [data directory](MetaParameters.md);
-- \** This gets overwritten by the [model type meta-parameter](MetaParameters.md) (if set);
+- \* These paths are relative to the [data directory](MetaParameters_v2);
+- \** This gets overwritten by the [model type meta-parameter](MetaParameters_v2) (if set);
 - \*** This path is relative to the `outputDir` directory.
 
 The specifiations for `mainModel` (or `model`) and `subModel` follow the same structure:
@@ -88,7 +86,7 @@ The specifiations for `mainModel` (or `model`) and `subModel` follow the same st
 | `topicOutput` | Path to the output topic JSON file * | No | |
 | `serialise` | Path to the output serialised model object * ** | Yes | `""` (no serialisation) |
 - \* These paths are relative to the `outputDir` directory;
-- \** Serialisation is necessary to later [infer documents](InferenceModule.md).
+- \** Serialisation is necessary to later [infer documents](InferenceModule_v2).
 
 There are also advanced specifications:
 
@@ -237,16 +235,3 @@ The matrix is in the form of a list of list of numbers:
 }
 ```
 
----
-
-[< Previous](LemmatiseModule.md) | [Index](index.md) | [Next >](InferenceModule.md)
-
-
-This work is licensed under a [Creative Commons Attribution 4.0 International
-License][cc-by-nc].
-
-[![CC BY-NC 4.0][cc-by-nc-image]][cc-by-nc]
-
-[cc-by-nc]: http://creativecommons.org/licenses/by-nc/4.0/
-[cc-by-nc-image]: https://i.creativecommons.org/l/by-nc/4.0/88x31.png
-[cc-by-nc-shield]: https://img.shields.io/badge/License-CC%20BY--NC%204.0-lightgrey.svg

@@ -1,6 +1,4 @@
-# Topic Mapping Pipeline [![CC BY-NC 4.0][cc-by-nc-shield]][cc-by-nc]
-
-[< Previous](LabelIndexModule.md) | [Index](index.md) | [Next >](CompareDistributionModule.md)
+# Topic Mapping Pipeline
 
 ---
 
@@ -10,7 +8,7 @@ The Topic Distribution module reads the topic weights in documents to get custom
 documents (or document fields), e.g. authors, organisations, years, etc. It then saves this information either in 
 the ***Topic JSON files***, or in separate ***Distribution JSON file***.
 
-The use of this module is optional, but required for using the [*BubbleMap* Topic Mapping module](TopicMappingModule.md) later.
+The use of this module is optional, but required for using the [*BubbleMap* Topic Mapping module](TopicMappingModule_v2) later.
 
 The Topic Distribution module is contained in the `P4_Analysis.TopicDistribution` package, in the
 `TopicDistribution.java` class.
@@ -38,8 +36,8 @@ The Topic Distribution module entry in the project file should have the followin
 | `output` or `mainOutput` (if the model is hierarchical) | Path to the output distributed (main) topics JSON * | No | |
 | `subOutput` | Path to the output distributed sub topics * | Required if the model is hierarchical | |
 | `distributions` | List of specifications for the distributions to estimate, see below | No | |
-- \* These paths are relative to the [data directory](MetaParameters.md);
-- \** This default value implies a non-hierarchical model, if the [model type meta-parameter](MetaParameters.md) is set to `hierarchical`, a path must be provided.
+- \* These paths are relative to the [data directory](MetaParameters_v2);
+- \** This default value implies a non-hierarchical model, if the [model type meta-parameter](MetaParameters_v2) is set to `hierarchical`, a path must be provided.
 
 The Topic Distribution module allows for multiple distributions to be calculated simultaneously. Each distribution
 is specified using an object in the `distributions` field shown above. A distribution specification has the following
@@ -71,9 +69,9 @@ structure:
 | `domainDataId` | Column name, in `domainData`, containing the same `fieldName` identifier for the domain entry | Yes | `"id"` |
 | `domainDataFields` | List of columns, from `domainData`, to include: `{"a":"A"}` -> include column `A` under key `a` | Yes | Empty object |
 - \* Setting `topPerTopic` to `-1` will save all entries in the distribution domain for each topic, setting it to `0` will only save the totals for each topic;
-- \** This path is relative to the [output directory](MetaParameters.md). If unset or empty, the distribution data will
+- \** This path is relative to the [output directory](MetaParameters_v2). If unset or empty, the distribution data will
   be saved with the topics, in the topic JSON file(s) instead.
-- \*** This path is relative to the [source directory](MetaParameters.md). Note that this additional domain data is
+- \*** This path is relative to the [source directory](MetaParameters_v2). Note that this additional domain data is
   only saved if the distribution is set to be written in a seperate distribution JSON file.
 
 The image below illustrates the results of using some of these options.
@@ -154,16 +152,3 @@ concatenation of the `fieldName` and `valueName` if these were specified.
 `distributions` lists all the distributions for that topic, recording the `field` and `value` used, and listing, for
 each unique value of `fieldName` (identified with `id`), the topic `weight` (limited to `topPerTopic` entries if not
 set to `-1`).
-
----
-
-[< Previous](LabelIndexModule.md) | [Index](index.md) | [Next >](CompareDistributionModule.md)
-
-This work is licensed under a [Creative Commons Attribution 4.0 International
-License][cc-by-nc].
-
-[![CC BY-NC 4.0][cc-by-nc-image]][cc-by-nc]
-
-[cc-by-nc]: http://creativecommons.org/licenses/by-nc/4.0/
-[cc-by-nc-image]: https://i.creativecommons.org/l/by-nc/4.0/88x31.png
-[cc-by-nc-shield]: https://img.shields.io/badge/License-CC%20BY--NC%204.0-lightgrey.svg
