@@ -1,4 +1,4 @@
-Welcome to the Topic_Mapping_Pipeline wiki!
+Welcome to the Topic Mapping Pipeline wiki!
 
 Check the documentation:
-- [Pipeline V2](DocumentationIndex_v2_)
+- [Pipeline version 2](DocumentationIndex_v2) - [Getting Started](GettingStarted_v2)
