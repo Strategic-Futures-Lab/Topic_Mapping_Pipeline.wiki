@@ -1,5 +1,3 @@
-# CSV Input
-
 The ***CSV Input*** module reads a corpus of document from a CSV file.
 
 # Specifications
