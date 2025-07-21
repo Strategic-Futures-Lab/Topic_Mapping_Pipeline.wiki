@@ -8,7 +8,7 @@ The Input modules are all contained within the `input` package.
 
 There are currently 6 input modules available:
 - [***CSV Input***](CSV%20Input) which reads document data structured in a CSV file
-- ***PDF Input*** which parses a collection of PDT files in a directory
+- [***PDF Input***](PDF%20Input) which parses a collection of PDT files in a directory
 - ***TXT Input*** which reads documents from a text (`.txt`) file or from a directory of text files
 - ***BIB Input*** which reads items from a BibTex (`.bib`) file
 - ***HTML Input*** which crawls text from HTML pages using a list of URLs provided in a CSV file
