@@ -4,19 +4,17 @@ The ***CSV Input*** module reads a corpus of document from a CSV file.
 
 The module `type` to use is `inputCSV`.
 
-| Name     | Description                                                | Optional | Default                                |
-|----------|------------------------------------------------------------|----------|----------------------------------------|
-| `source` | Path to the input CSV file *                               | No       |                                        |
-| `output` | Path to the output corpus JSON file **                     | No       |                                        |
-| `fields` | Document attributes to read from the input `.csv` file *** | No       |                                        |
-| `name`   | Corpus name                                                | Yes      | Name of the module in the YAML configs |
+| Name     | Description                                     | Optional | Default                                |
+|----------|-------------------------------------------------|----------|----------------------------------------|
+| `source` | Path to the input CSV file *                    | No       |                                        |
+| `output` | Path to the output corpus JSON file **          | No       |                                        |
+| `fields` | Document attributes to read from the input file | No       |                                        |
+| `name`   | Corpus name                                     | Yes      | Name of the module in the YAML configs |
 
-- \* This path is relative to the [source directory](MetaParameters_v2):
-    - the CSV and GTR modules accept a `.csv` file;
-    - the PDF module accept a directory input containing `.pdf` files;
-    - the TXT module accepts either a single `.txt` file or a directory containing `.txt` files.
-- \** This path is relative to the [data directory](MetaParameters_v2).
-- \*** For example, if the input file has the columns `A,B,C`, and `fields` is set to `{"a":"A","c":"C"}`, then each document in the corpus file will have `"d":{"a":...,"c":...}` with the values from columns `A` and `C` respectively
+- \* This path is relative to the [source directory](Project%20Parameters) and should point to a `.csv` file
+- \** This path is relative to the [data directory](Project%20Parameters)
+
+`fields` lets you provide a list of key-value pairs. Keys represent the name of document attributes as saved in the corpus file. Values are the name of document attributes as described in the input CSV file.
 
 # Example
 

@@ -43,7 +43,7 @@ Under the `directories` subheading, you can specify *optional* directories for d
 
 These parameters are optional. They will complete the paths defined by each module:
 
- `project` + [ `sources` | `data` | `output` ] + `filename`
+ path_to_pipeline + [`project`] + [ `sources` | `data` | `output` ] + `filename`
 
 By default, these will be set to `""` (empty string).
 
@@ -72,3 +72,42 @@ With the above configurations:
  - temporary data will be saved in *<executable location>/projects/my_portfolio/out/tmp/*
  - output data will be saved in *<executable location>/projects/my_portfolio/out/*
  - when exporting documents, the fields *author*, *title* and *date* will be kept (unless this parameter is overwritten at module level)
+
+# Run Sequence
+
+The run sequence allows you to specify which modules to execute when you launch the pipeline. It simply requires you to list the name of modules under the `run` heading.
+
+## Example
+
+```yaml
+# module sequence
+run:
+  - first_module
+  - second_module
+  # - third_module
+  - fourth_module
+```
+
+In the example above, when launched, the pipeline will first parse this YAML configuration file, and then will execute the modules named *first_module*, *second_module* and *fourth_module*. 
+
+*third_module* is skipped, since it is commented in the run sequence. Therefore, you can use comments to quickly toggle modules on or off.
+
+# Module Parameters
+
+You can declare a configuration block for each module you wish to run. The block should be under the heading of the module name (same name used in the run sequence).
+
+With the module name, each configuration block should indicate the module type. Then, the mandatory parameters for this module type must be described too. On top of the module optional parameters, you can also add an optional `run` parameter. It defaults to `true` (meaning the module will run). When set to `false`, the module will not run, even if it's listed in the run sequence. 
+
+## Example
+```yaml
+# modules
+first_module:
+  type: inputCSV
+  ... 
+
+second_module:
+  type: buildText
+  run: false
+  ...
+```
+In the example above, we have defined two modules, named `first_module` and `second_module` respectively. `first_module` is an Input CSV module, while `second_module` is a Build TExt module. Because `second_module` has `run` set to `false`, it will not execute when the pipeline is launched.
