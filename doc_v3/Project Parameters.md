@@ -42,7 +42,8 @@ Under the `directories` subheading, you can specify *optional* directories for d
 `sources`, `data` and `output` are all relative to `project`. `project` is relative to the location of the pipeline's executable.
 
 These parameters are optional. They will complete the paths defined by each module:
-> `project` + [ `sources` | `data` | `output` ] + `filename`
+
+ `project` + [ `sources` | `data` | `output` ] + `filename`
 
 By default, these will be set to `""` (empty string).
 
