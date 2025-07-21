@@ -2,6 +2,7 @@
 
 Documentation:
 - Version 3 (in progress)
+  - [Project Parameters](Project%20Parameters)
   - [Inputs](Inputs)
 - [Version 2](DocumentationIndex_v2)
    - [Getting Started](GettingStarted_v2)

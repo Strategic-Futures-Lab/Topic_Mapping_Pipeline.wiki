@@ -1,7 +1,9 @@
 Welcome to the Topic Mapping Pipeline wiki!
 
 Version 3 (*in progress*):
-- [Inputs](Inputs)
+- [Project Parameters](Project%20Parameters)
+- Modules
+  - [Inputs](Inputs)
 
-Check the documentation:
+Version 2, check the documentation:
 - [Pipeline version 2](DocumentationIndex_v2) - [Getting Started](GettingStarted_v2)
