@@ -1,10 +1,8 @@
 The ***CSV Input*** module reads a corpus of document from a CSV file.
 
-# Specifications
+## Module Parameters
 
 The module `type` to use is `inputCSV`.
-
-## Parameters
 
 | Name     | Description                                                | Optional | Default                                |
 |----------|------------------------------------------------------------|----------|----------------------------------------|
@@ -22,7 +20,19 @@ The module `type` to use is `inputCSV`.
 
 ## Example
 
-Configuration:
+### Input
+
+The input is a CSV file, `dataset.csv`, with documents organised in rows:
+
+```csv
+title, year, description, source
+"title of first doc", 2014, "description of first doc", "portfolio 1" 
+...
+```
+
+### Module Configurations
+
+The CSV input module (named `csvCorpusReader`) can be configured as follows:
 
 ```yaml
 csvCorpusReader:
@@ -36,7 +46,10 @@ csvCorpusReader:
     text: description
 ```
 
-Output:
+### Output
+
+The module will produce a JSON file, `corpus.json`, containing a structured corpus to use in subsequent modules:
+
 ```json5
 {
   "name": "my_corpus",
