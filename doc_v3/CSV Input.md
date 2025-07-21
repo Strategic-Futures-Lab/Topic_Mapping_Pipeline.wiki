@@ -12,7 +12,7 @@ The module `type` to use is `inputCSV`.
 | `name`   | Corpus name                                     | Yes      | Name of the module in the YAML configs |
 
 - \* This path is relative to the [source directory](Project%20Parameters) and should point to a `.csv` file
-- \** This path is relative to the [data directory](Project%20Parameters)
+- \** This path is relative to the [data directory](Project%20Parameters) and should point to a `.json` file
 
 `fields` lets you provide a list of key-value pairs. Keys represent the name of document attributes as saved in the corpus file. Values are the name of document attributes as described in the input CSV file.
 
