@@ -1,6 +1,6 @@
 The ***CSV Input*** module reads a corpus of document from a CSV file.
 
-## Module Parameters
+# Module Parameters
 
 The module `type` to use is `inputCSV`.
 
@@ -18,9 +18,9 @@ The module `type` to use is `inputCSV`.
 - \** This path is relative to the [data directory](MetaParameters_v2).
 - \*** For example, if the input file has the columns `A,B,C`, and `fields` is set to `{"a":"A","c":"C"}`, then each document in the corpus file will have `"d":{"a":...,"c":...}` with the values from columns `A` and `C` respectively
 
-## Example
+# Example
 
-### Input
+## Input
 
 The input is a CSV file, `dataset.csv`, with documents organised in rows:
 
@@ -30,7 +30,7 @@ title, year, description, source
 ...
 ```
 
-### Module Configurations
+## Module Configurations
 
 The CSV input module (named `csvCorpusReader`) can be configured as follows:
 
@@ -46,7 +46,7 @@ csvCorpusReader:
     text: description
 ```
 
-### Output
+## Output
 
 The module will produce a JSON file, `corpus.json`, containing a structured corpus to use in subsequent modules:
 
