@@ -6,15 +6,14 @@ The module `type` to use is `inputCSV`.
 
 | Name     | Description                                     | Optional | Default                                |
 |----------|-------------------------------------------------|----------|----------------------------------------|
-| `source` | Path to the input CSV file *                    | No       |                                        |
-| `output` | Path to the output corpus JSON file **          | No       |                                        |
+| `source` | Path to the input CSV file                      | No       |                                        |
+| `output` | Path to the output corpus JSON file             | No       |                                        |
 | `fields` | Document attributes to read from the input file | No       |                                        |
 | `name`   | Corpus name                                     | Yes      | Name of the module in the YAML configs |
 
-- \* This path is relative to the [source directory](Project%20Parameters) and should point to a `.csv` file
-- \** This path is relative to the [data directory](Project%20Parameters) and should point to a `.json` file
-
-`fields` lets you provide a list of key-value pairs. Keys represent the name of document attributes as saved in the corpus file. Values are the name of document attributes as described in the input CSV file.
+- `source` is relative to the [source directory](Project%20Parameters) and should point to a `.csv` file
+- `output` is relative to the [data directory](Project%20Parameters) and should point to a `.json` file
+- `fields` lets you provide a list of key-value pairs. Keys represent the name of document attributes as saved in the corpus file. Values are the name of document attributes as described in the input CSV file.
 
 # Example
 
